@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; text-align: center; padding: 70px 20px; background: #eaf6ff; color: #0b0e22; }
+h1 { font-size: 46px; margin: 0 0 30px; }
+button { font-size: 24px; font-weight: 700; padding: 16px 30px; border: 0; border-radius: 14px; background: #1580d8; color: #fff; cursor: pointer; }
+#resultado { font-size: 32px; font-weight: 700; margin-top: 36px; }
